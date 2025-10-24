@@ -1,0 +1,73 @@
+main {
+            margin-top: 120px;
+            width:500px;
+            margin: auto;
+            text-align: left;
+        }
+        
+        body {
+            color:white;  
+            font-family:arial, san-serif; 
+            text-align: center;
+            margin: 0;
+            background-color: rgb(30, 91, 71);
+            background-image: url(../images/giphy.gif);
+            background-size:cover
+            
+        }
+        p{
+            color: white;
+            font-family:sans-serif;
+            text-align: left;
+            filter:drop-shadow(2px 1px 0px #000)
+        }
+        header{
+            background-size: cover;
+            background-position: center;
+            padding-top: 400px;
+            background-image: url(../images/rod-wave-variance-84093.jpg);
+            background-color: rgb(30, 91, 71);
+            background-position: center;
+            font-family:"estro-mn", sans-serif;
+            font-style: italic;
+            text-align:center 
+        }
+        a{
+            color: white;
+            text-decoration: none;
+        }
+        a:hover{
+            color: gray;
+            text-decoration: underline;
+        }
+        nav{background-color: rgba(0,0,0,.6);
+            padding: 6px;
+            font-family:"estro-mn", sans-serif;
+        }
+        h3{
+            font-family:"estro-mn", sans-serif;
+            filter: drop-shadow(1px 2px 0px #000);
+            color: silver;
+        }
+
+        .left{
+            width: 230px;
+            float: left;
+        }
+        .right{
+            width: 230px;
+            float: right;
+        }
+        .photo img{
+            width:100%;
+            padding-top: 20px;
+        }
+        .photo{
+            margin-bottom: 15px;
+        }
+
+
+        audio{
+
+            filter: drop-shadow(1px 1px 2px #000);
+        }
